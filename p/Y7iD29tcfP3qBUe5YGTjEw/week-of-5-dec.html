@@ -164,7 +164,7 @@ a.wa{font-weight:700;min-height:44px;display:inline-flex;align-items:center;bord
         <span class="go">See recipe ↓</span>
       </a>
     </div>
-    <div class="shopbar" aria-label="Jump to shopping"><a href="#shop1">Shop 1</a><a href="#shop1-still">Shop 1: still to add</a></div>
+    <div class="shopbar" aria-label="Jump to shopping"><a href="#shop1">Shop 1</a><a href="#shop2">Shop 2</a><a href="#shop1-still">Shop 1: still to add</a></div>
   </section>
 
   <section class="flags" aria-labelledby="h-flags">
@@ -172,8 +172,8 @@ a.wa{font-weight:700;min-height:44px;display:inline-flex;align-items:center;bord
     <ul>
       <li>Menu changed on Sat 5 Dec: salmon moves to Sunday, tuna spaghetti replaces the steak on Monday, no dinners Thursday and Friday.</li>
       <li>One order for everything this week: no Tuesday shop.</li>
-      <li>WhatsApp was not working on Friday, so nothing from the group was read this week.</li>
       <li>Tuna spaghetti: fresh tuna fillets; the green olives in the pantry replace taggiasca olives.</li>
+      <li>From the group (Thu 3 Dec): vanilla paste, baking soda, Eliza&#x27;s food. No Wednesday order is planned, so they are listed under Shop 2 to buy when you next order.</li>
     </ul>
   </section>
 
@@ -456,6 +456,26 @@ Ran out of something? Write it here.</pre>
         </ul>
         </div>
         <p class="pantry">Already in the pantry: honey, sweet soy sauce, rice vinegar, sesame oil, soy sauce, sesame seeds (Sun); capers, sun-dried tomatoes, green olives (Mon); plain flour, panko, Parmesan 40 g (Tue); sweetcorn and kidney beans (tins), tomato passata, vegetable stock cube, brown sugar, smoked paprika (Wed). Salt, black pepper, olive oil and vegetable oil are not listed.</p>
+      </div>
+
+      <div class="shop" id="shop2" data-shop="shop2">
+        <div class="shophead">
+          <div><h2>Shop 2</h2><div class="when">No Wednesday order planned this week (away Thu and Fri) · items from the group, Tue 8 Dec</div></div>
+          <span class="count" data-count></span>
+        </div>
+        <div class="store" id="shop2-grandiose"><h3>Grandiose</h3><p class="storenote">Cart filled Sat 5 Dec: 7 lines, AED 152.10 shown. Nothing ordered.</p>
+        <div class="group"><h4>Added from WhatsApp</h4><ul class="items">
+          <li><label><input type="checkbox" id="shop2-wa-vanilla-paste"><span class="what">Vanilla paste <span class="tagwa">WhatsApp</span></span></label></li>
+          <li><label><input type="checkbox" id="shop2-wa-baking-soda"><span class="what">Baking soda <span class="for">(original: &quot;banking soda&quot;)</span> <span class="tagwa">WhatsApp</span></span></label></li>
+        </ul>
+        </div>
+        </div>
+        <div class="store" id="shop2-any-shop"><h3>Any shop</h3>
+        <div class="group"><h4>Added from WhatsApp</h4><ul class="items">
+          <li><label><input type="checkbox" id="shop2-wa-elizas-food"><span class="what">Eliza&#x27;s food <span class="for">(not clear which item; original: &quot;Eliza&#x27;s food&quot;)</span> <span class="tagwa">WhatsApp</span></span></label></li>
+        </ul>
+        </div>
+        </div>
       </div>
     </div>
     <div class="actions"><button class="reset" id="reset" type="button">Clear all ticks</button></div>
